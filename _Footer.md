@@ -1,1 +1,1 @@
-Reader map. Canonical text is in the repository: [docs/en](https://github.com/iot-solutions-ru/ispf/blob/main/docs/en/readme.md) · [docs/ru](https://github.com/iot-solutions-ru/ispf/blob/main/docs/ru/readme.md) · [ispf.ai](https://ispf.ai)
+Инженерная документация ISPF · Полный справочник в репозитории: [docs/ru](https://github.com/iot-solutions-ru/ispf/blob/main/docs/ru/readme.md) · [docs/en](https://github.com/iot-solutions-ru/ispf/blob/main/docs/en/readme.md) · [ispf.ai](https://ispf.ai)

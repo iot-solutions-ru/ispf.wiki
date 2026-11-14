@@ -1,18 +1,21 @@
-**ISPF**
+**Руководство (RU)**
 
-- [Home](Home)
-- [По-русски](Russian)
+- [Обзор платформы](Home)
+- [1. Быстрый старт (15 мин)](Quick-Start)
+- [2. Устройство и объекты](Platform-Model)
+- [3. Драйверы и приборы](Drivers-and-Devices)
+- [4. Формулы, тревоги, BPMN](Formulas-Alarms-and-BPMN)
+- [5. Экраны и мнемосхемы](Screens-and-SCADA)
+- [6. Сборка приложений](Building-Solutions)
+- [7. Частые ошибки](Common-Mistakes)
+- [8. Словарь терминов](Glossary)
 
-**Start**
+**English**
 
-- [Learn](https://github.com/iot-solutions-ru/ispf/blob/main/docs/en/learn.md)
-- [Try in 15 min](https://github.com/iot-solutions-ru/ispf/blob/main/docs/en/getting-started.md#try-ispf-15-minutes)
-- [Обучение](https://github.com/iot-solutions-ru/ispf/blob/main/docs/ru/learn.md)
-- [За 15 минут](https://github.com/iot-solutions-ru/ispf/blob/main/docs/ru/getting-started.md)
+- [English Overview & Guide](English)
 
-**Catalog**
+**Полный справочник (в коде)**
 
-- [English docs](https://github.com/iot-solutions-ru/ispf/blob/main/docs/en/readme.md)
-- [Русский каталог](https://github.com/iot-solutions-ru/ispf/blob/main/docs/ru/readme.md)
-- [ispf.ai](https://ispf.ai)
-- [Repository](https://github.com/iot-solutions-ru/ispf)
+- [Каталог docs/ru](https://github.com/iot-solutions-ru/ispf/blob/main/docs/ru/readme.md)
+- [Catalog docs/en](https://github.com/iot-solutions-ru/ispf/blob/main/docs/en/readme.md)
+- [Демостенд](https://demo.iot-solutions.ru/) · [ispf.ai](https://ispf.ai)
